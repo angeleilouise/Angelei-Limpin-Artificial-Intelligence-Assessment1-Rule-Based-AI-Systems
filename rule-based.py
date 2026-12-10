@@ -16,7 +16,7 @@ from sklearn.metrics import (
 # --------------------------------------------------
 
 files = glob.glob(
-    "/kaggle/input/**/healthy_eating_dataset.csv",
+    "healthy_eating_dataset.csv",
     recursive=True
 )
 
@@ -327,7 +327,7 @@ df["Model 1"] = df.apply(model1, axis=1)
 df["Model 2"] = df.apply(model2, axis=1)
 
 output_file = (
-    "/kaggle/working/healthy_eating_classified.csv"
+    "healthy_eating_classified.csv"
 )
 
 df.to_csv(output_file, index=False)
