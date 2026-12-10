@@ -56,7 +56,7 @@ plt.rcParams.update({
 
 
 # --------------------------------------------------
-# BAR CHARTS (from the earlier graph.py)
+# BAR CHARTS
 # --------------------------------------------------
 
 def draw_bar_charts(path="metrics_and_distribution_bars.png"):
@@ -153,7 +153,7 @@ def draw_table2_heatmap(path="table2_performance_heatmap.png"):
 
 
 # --------------------------------------------------
-# PIE CHART HELPER
+# PIE CHART 
 # --------------------------------------------------
 
 def draw_pie(ax, counts, title=None, show_names=False):
